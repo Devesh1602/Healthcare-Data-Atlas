@@ -1,6 +1,6 @@
-# MedFusion: Reshaping Healthcare with Multimodal Generative AI
+# NeuroLift: Reshaping Healthcare with Multimodal Generative AI
 
-Welcome to MedFusion: Reshaping Healthcare with Multimodal Generative AI, an AI-powered medical assistant web app designed to provide personalised healthcare recommendations, connect users with specialists, and offer mental health support. Leveraging advanced technologies like Machine Learning and Generative AI, my goal is to empower individuals to make informed healthcare decisions and enhance their well-being.
+Welcome to NeuroLift: Reshaping Healthcare with Multimodal Generative AI, an AI-powered medical assistant web app designed to provide personalised healthcare recommendations, connect users with specialists, and offer mental health support. Leveraging advanced technologies like Machine Learning and Generative AI, my goal is to empower individuals to make informed healthcare decisions and enhance their well-being.
 
 
 ## Web App Link
